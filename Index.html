@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Humidor Collection</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0a3d2a; /* Dark green background to match the beachy, nautical theme */
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #0a3d2a;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .search {
+            display: flex;
+            align-items: center;
+        }
+
+        .search input {
+            padding: 5px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px;
+            background-color: #0a3d2a;
+        }
+
+        .hero-image {
+            width: 50%;
+            height: auto;
+            background-image: url('https://via.placeholder.com/600x400?text=Woman+on+Boat'); /* Placeholder for the woman on boat image */
+            background-size: cover;
+        }
+
+        .hero-text {
+            width: 45%;
+            text-align: left;
+        }
+
+        .hero-text h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .hero-text p {
+            font-size: 1.2em;
+        }
+
+        #creations {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .products {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .product {
+            width: 200px;
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: auto;
+        }
+
+        #portfolio {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+        }
+
+        footer {
+            padding: 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            background-color: #0a3d2a;
+            border-top: 1px solid white;
+        }
+
+        .footer-logo {
+            font-size: 2em;
+        }
+
+        .contact {
+            text-align: left;
+        }
+
+        .policies {
+            text-align: left;
+        }
+
+        .policies a {
+            display: block;
+            color: white;
+            text-decoration: none;
+        }
+
+        .connect {
+            text-align: left;
+        }
+
+        .connect form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .connect input {
+            padding: 10px;
+            width: 300px;
+        }
+
+        .connect button {
+            padding: 10px;
+            background-color: #ffffff;
+            color: #0a3d2a;
+            border: none;
+            cursor: pointer;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 10px;
+            font-size: 0.8em;
+        }
+
+        /* Beachy enhancements: Add subtle wave patterns or sandy colors if desired, but keeping close to images */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://via.placeholder.com/1920x1080?text=Subtle+Beachy+Texture'); /* Optional beachy texture overlay */
+            opacity: 0.1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Welcome</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#">Service List</a></li>
+                <li><a href="#">More</a></li>
+            </ul>
+        </nav>
+        <div class="logo">The Humidor Collection</div>
+        <div class="search">
+            <input type="text" placeholder="SEARCH">
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-image"></div>
+        <div class="hero-text">
+            <h1>Embroidery by the Sea</h1>
+            <p>Welcome to The Humidor Collection, where every stitch tells a story. Our sewing and embroidery customization services bring your everyday products to life with unique nautical and beach-themed designs.</p>
+        </div>
+    </section>
+
+    <section id="creations">
+        <h2>Our Creations</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/200?text=Custom+Name+Cap" alt="Custom Name Cap">
+                <p>Custom Name Cap</p>
+                <p>$25.00</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/200?text=Embroidered+Canvas+Bag" alt="Embroidered Canvas Bag">
+                <p>Embroidered Canvas Bag</p>
+                <p>$40.00</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/200?text=Personalized+Beach+Towel" alt="Personalized Beach Towel">
+                <p>Personalized Beach Towel</p>
+                <p>$50.00</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/200?text=Nautical+Anchor+Tote" alt="Nautical Anchor Tote">
+                <p>Nautical Anchor Tote</p>
+                <p>$45.00</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/200?text=Seaside+Throw+Pillow" alt="Seaside Throw Pillow">
+                <p>Seaside Throw Pillow</p>
+                <p>$30.00</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300?text=Woman+Laughing" alt="Woman Laughing">
+            <img src="https://via.placeholder.com/300?text=Airplane+Tail" alt="Airplane Tail">
+            <img src="https://via.placeholder.com/300?text=Shampoo+Bottle" alt="Shampoo Bottle">
+            <img src="https://via.placeholder.com/300?text=Green+Leaf" alt="Green Leaf">
+            <img src="https://via.placeholder.com/300?text=Buildings" alt="Buildings">
+            <img src="https://via.placeholder.com/300?text=Pear+on+Plate" alt="Pear on Plate">
+            <img src="https://via.placeholder.com/300?text=Mountains" alt="Mountains">
+            <img src="https://via.placeholder.com/300?text=Person+Reading+Book" alt="Person Reading Book">
+            <img src="https://via.placeholder.com/300?text=Runner" alt="Runner">
+            <!-- Add more if needed to match the grid -->
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">The Humidor Collection</div>
+        <div class="contact">
+            <p>864-510-9022</p>
+            <p>carteremily12@gmail.com</p>
+            <p>Charleston, SC, USA</p>
+        </div>
+        <div class="policies">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Accessibility Statement</a>
+            <a href="#">Statement of Shipping Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Refund Policy</a>
+        </div>
+        <div class="connect">
+            <h3>Connect With Us</h3>
+            <form>
+                <input type="email" placeholder="Email*" required>
+                <label>
+                    <input type="checkbox"> Yes, subscribe me to your newsletter.
+                </label>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </footer>
+
+    <div class="footer-bottom">
+        © 2025 By The Humidor Collection.
+    </div>
+
+</body>
+</html>
